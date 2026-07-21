@@ -29,7 +29,7 @@ git clone https://github.com/rajatrajput121020-prog/Food-blog-webpage.git
 cd pro1.html
 ```
 
-3. Open the `index.html` file in your browser.
+3. Open the `proj1.html` file in your browser.
 
 You can also use the Live Server extension in VS Code to view the website.
 
