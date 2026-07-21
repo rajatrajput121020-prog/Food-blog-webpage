@@ -20,7 +20,7 @@ This is a simple Food Blog website built using HTML and CSS. The project feature
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/your-username/food-blog-website.git
+git clone https://github.com/rajatrajput121020-prog/Food-blog-webpage.git
 ```
 
 2. Open the project folder.
